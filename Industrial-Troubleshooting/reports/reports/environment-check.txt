@@ -1,0 +1,4 @@
+﻿All required libraries are available
+PyTorch: 2.2.2+cu121
+Torchvision: 0.17.2+cu121
+CUDA: True
