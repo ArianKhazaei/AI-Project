@@ -1,0 +1,32 @@
+﻿/* DatasetPreview uses the shared visual system defined by DatasetManager.css. */
+.dataset-details {
+  min-width: 0;
+}
+
+.dataset-details > .dataset-stats {
+  margin-bottom: 22px;
+}
+
+.dataset-details > .dataset-section-heading {
+  margin-top: 20px;
+}
+
+.dataset-details > .dataset-section-heading:first-of-type {
+  margin-top: 0;
+}
+
+.dataset-details .dataset-column-selection {
+  padding: 2px 0;
+}
+
+.dataset-details .dataset-target {
+  margin-bottom: 20px;
+}
+
+.dataset-details .dataset-table-wrapper {
+  margin-top: 12px;
+}
+
+.dataset-details .dataset-selection-summary {
+  margin-top: 14px;
+}
