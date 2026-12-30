@@ -1,0 +1,108 @@
+
+# ==============================
+# Neural Lab - Git Ignore
+# ==============================
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python tools
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Frontend / Node
+node_modules/
+dist/
+build/
+.vite/
+*.tsbuildinfo
+.npm/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.suo
+*.user
+*.swp
+*.swn
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary files
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.bak
+*.old
+
+# Runtime files
+*.pid
+*.seed
+*.sock
+
+# Model checkpoints and weights
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Dataset files
+*.npz
+*.npy
+*.parquet
+*.h5
+*.hdf5
+
+# Local experiment outputs
+runs/
+outputs/
+checkpoints/
+tensorboard/
+wandb/
+
+# Local application data
+*.db
+*.sqlite
+*.sqlite3
+
+# Neural Lab local packages
+# Keep project architecture and source files tracked
+saves/*
+!saves/.gitkeep
+
+# Reports and generated diagnostics
+report/*
+!report/.gitkeep
+
+# Local backups
+backup/
+
+# Keep example configuration
+!.env.example
