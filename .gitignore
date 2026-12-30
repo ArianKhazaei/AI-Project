@@ -1,0 +1,66 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node.js
+node_modules/
+dist/
+build/
+.vite/
+*.tsbuildinfo
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Dataset files
+*.npy
+*.npz
+*.parquet
+*.h5
+*.hdf5
+
+# Experiment outputs
+runs/
+outputs/
+checkpoints/
+tensorboard/
+wandb/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Neural Lab
+backup/
+saves/*
+!saves/.gitkeep
+report/*
+!report/.gitkeep
