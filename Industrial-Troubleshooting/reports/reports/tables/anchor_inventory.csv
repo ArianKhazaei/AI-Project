@@ -1,0 +1,16 @@
+cluster,category,anchors,feature_dim
+0,grid,10,128
+1,toothbrush,10,128
+2,cable,10,128
+3,metal_nut,10,128
+4,hazelnut,10,128
+5,wood,10,128
+6,transistor,10,128
+7,pill,10,128
+8,tile,10,128
+9,zipper,10,128
+10,bottle,10,128
+11,leather,10,128
+12,capsule,10,128
+13,screw,10,128
+14,carpet,10,128
